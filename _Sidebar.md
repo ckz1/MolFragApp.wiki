@@ -1,3 +1,3 @@
 - [Home](Home)
-- About
-- Contact
+- [About](About)
+- [Contact](Contact)
