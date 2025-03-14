@@ -1,7 +1,7 @@
 Welcome to the MolFragApp wiki!
 
-[About](About.md)
+[About](About)
 
-[Contact](Contact.md)
+[Contact](Contact)
 
-[Markdown](Markdown.md)
+[Markdown](Markdown)
