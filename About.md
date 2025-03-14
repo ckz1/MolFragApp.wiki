@@ -8,36 +8,36 @@
 
 ## Introduction
 
-MolFragApp is a Python-based project that uses molecular structure files in 'xyz' format for fragmentation analysis and trajectory visualization.
+**MolFragApp** is a Python-based project that uses molecular structure files in 'xyz' format for fragmentation analysis and trajectory visualization.
 
 ## Demonstration
 
 ### Interface
 
-![](../main/images/overview.png)
+![](https://github.com/ckz1/MolFragApp/blob/main/images/overview.png)
 
 ### Setting Parameters
 
-![](../main/images/parameter.png)
+![](https://github.com/ckz1/MolFragApp/blob/main/images/parameter.png)
 
 > - The configuration of [bond length](https://baike.baidu.hk/item/%E9%8D%B5%E9%95%B7/2442392) and ~~number of atoms~~ should be considered carefully based on the specific system and problem.
 > - The configuration for the number of atoms was not suitable and has been removed.
 
 ### Analysis Results
 
-![](../main/images/result.png)
+![](https://github.com/ckz1/MolFragApp/blob/main/images/result.png)
 
 #### Fragmentation
 
-![](../main/images/frag_split.gif)
+![](https://github.com/ckz1/MolFragApp/blob/main/images/frag_split.gif)
 
 #### Trajectory Statistics
 
-![](../main/images/multitraj_stat.gif)
+![](https://github.com/ckz1/MolFragApp/blob/main/images/multitraj_stat.gif)
 
 #### Viewing the Animation
 
-![](../main/images/singletraj_geom_ene.gif)
+![](https://github.com/ckz1/MolFragApp/blob/main/images/singletraj_geom_ene.gif)
 
 ## Usage
 
