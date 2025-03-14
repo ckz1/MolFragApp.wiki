@@ -1,1 +1,2 @@
-[Home](Home)   About    Contact
+| [Home](Home) | [About](About) | [Contact](contact) |
+|     :-:      |      :-:       |         :-:        |
